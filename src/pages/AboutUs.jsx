@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { assetPath } from '../utils/assets'
 
 const features = [
   {
@@ -27,7 +28,7 @@ export default function AboutUs() {
       {/* Hero */}
       <section className="relative w-full h-[500px] md:h-[614px] flex items-center justify-center bg-deep-charcoal overflow-hidden">
         <img
-          src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-dNIirP2_7SiJY4MG5UoP531VHR5fjgVv_H7PrrmoyO4qP6ZJGDBIyozlOHkADdkrWO61x4ws6kn7D_-8zNxDE3BwCa1SuNHUt77u75JV8qVx-_1E5C4utYFbiczlMZuBX-PWUWuyV3VsWxFbDHxEt6mvKZzBcs6vhD24CLjtuvVw3_vfC2qkAWURzvA2pcJXCJc_vj6YEcLgv3Tk56DmF6aD-J5CgPtSfy_sIBf4JB6DMe_QhRuzqnAHNO8pGgeqFy6yKpR4PUYG"
+          src={assetPath('/images/hero-craftsman.jpg')}
           alt="High end carpentry"
           className="absolute inset-0 w-full h-full object-cover opacity-60"
         />
@@ -67,7 +68,7 @@ export default function AboutUs() {
           <div className="md:col-span-7 grid grid-cols-2 gap-4 h-[500px] md:h-[600px]">
             <div className="col-span-1 h-full rounded-lg overflow-hidden bg-surface-container-high relative group">
               <img
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjL4GIrS08DvtYtDDoEl8UwUea41s41lWkU59lW-3AaIRUi9qf2lcp8TVjLms5uEgayoITx1RHUz6R5U52B0g-ycnp22NsZZWViw8HPZHud_Uhn34GInflDzTBOSJdIpbyKLKFe9Dy6maOyRLajZCwS-6ZKU2xfGmbrFnIQJDKN9-VbcDX78Q9nLPrBtDmMqqXwk9vqyGBZ6h1W37CA_KIoBcTVI_7IpFZXWzFWVL210zT2VXcUH86GuFT8O7I6vZZxrw2FWCRhNbI"
+                src={assetPath('/images/about-wood-grain.jpg')}
                 alt="Detailed wood grain"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
@@ -75,7 +76,7 @@ export default function AboutUs() {
             <div className="col-span-1 grid grid-rows-2 gap-4 h-full">
               <div className="row-span-1 rounded-lg overflow-hidden bg-surface-container-high relative group">
                 <img
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCasUVbMncIiC9wUF_0Sel55uGQHTD7aEXzZRVB4dpMXGDNQkbtmn6zwCABSoBHicAF1X9IXU5N_TEa00rMqjhQCuDZXEm4kTNVNAY81yN-Nfm5SerHSU5B-UJjAbWIW9-Q4mbeiQdGQKP_V77romixL3bMySE0Pd81HPTGS1k9Ksa5LI5T1GFKe_yXGZovmWBeq4zUxWEPrrVDZt5iV-V4JfjQnn6nX987oRyLfzOaRVnvJr4VCNg-dIf5ze2QbKLw67SNpUMJMdNF"
+                  src={assetPath('/images/about-construction.jpg')}
                   alt="Construction site"
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />

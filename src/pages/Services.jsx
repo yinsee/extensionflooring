@@ -1,5 +1,7 @@
 import { Link } from 'react-router-dom'
 
+import { assetPath } from '../utils/assets'
+
 const services = [
   {
     title: 'Hardwood & Laminate',
@@ -7,7 +9,7 @@ const services = [
     tagColor: 'bg-warm-oak',
     desc: 'We source and install top-tier engineered hardwood and high-durability laminates. Our precision fitting ensures seamless transitions, acoustic dampening, and long-lasting structural integrity for both residential and commercial spaces.',
     features: ['European Oak & Walnut finishes', 'Commercial-grade laminate options', 'Moisture barrier & underlayment expertise'],
-    img: 'https://lh3.googleusercontent.com/aida-public/AB6AXuAV1bWoSjr0EDvagyylXEzgblWyeaxkRe5UI8b3tWGS6wiL9_n8bBsKb0UkiXLuY9md4EvigEXJklCJGsU4nE0TaEL6rRP4VNo_yQHs_FR6Eofc9PqARosHvJQZXsaNFLKUZgr2QdS7HF40xDmKIQkjPbTwQUFmGfyZtolbKO81gjib9ILA-2ZXzgZxxBi3SSjuptMyjyIxUxNSaFc-KHFacRwnrurawL4pEdVQp2PyrisKJ-WYiZpDViyWIEeQWbbKnP3CNQStAQfJ',
+    img: assetPath('/images/service-hardwood.jpg'),
   },
   {
     title: 'Premium Carpets',
@@ -15,7 +17,7 @@ const services = [
     tagColor: '',
     desc: 'Experience ultimate comfort and acoustic control with our curated selection of broadloom and carpet tiles. Ideal for executive offices, luxury residences, and specialized acoustic environments.',
     features: ['100% Wool & Nylon blends', 'Custom sizing & binding services', 'Heavy-traffic commercial solutions'],
-    img: 'https://lh3.googleusercontent.com/aida-public/AB6AXuAXQq0emsMbAX88P3Us6qnxRctdJDynU9ZMInUH8YCQSjWeVaZJYkIkhZaiSCeqnRIHAvhnENxwz9z-V35BWijyOnfYqxQXNR1SoGT6hurNwXyxZy_8EqJXqkCHP0TuAE9BdHmRZl60eHwD13RoyojjHtM41d9Kq1xLnOa4CnzwfIT7f9oyWNSKQ9_OuFdcz_wjuAZqG0aE8zb4ysagkNtGKa64jqH9AIikH-Dt0NyrhDAAdtN4mHAyBCa86KbAfP_L2PQWLgCWzWmy',
+    img: assetPath('/images/service-carpets.jpg'),
   },
   {
     title: 'Bespoke Carpentry',
@@ -23,7 +25,7 @@ const services = [
     tagColor: 'bg-deep-charcoal',
     desc: 'Beyond flooring, we offer tailored carpentry services. From custom skirting boards and architectural trim to structural sub-floor leveling and bespoke staircase cladding, our master carpenters deliver flawless integration.',
     features: ['Architectural trim & molding', 'Staircase design & cladding', 'Structural sub-floor preparation'],
-    img: 'https://lh3.googleusercontent.com/aida-public/AB6AXuD65wcYsHXbgnbCtKafrMmrn2o1JYEEFxpvzkVQMIv1TH0uMKkp9zbEoeVnQXq1RUROecXcT0_tMqCg8E0ACav_SS4wtCDhtIsbR1uST-jhynG8lJVVEScQwOAu_JtwEnfWyEYE_oNLMuCzvIIFM8urbMOdGbG8Rx-HDVaXfNhHNIQoky0BOog9TJZ1A1jYprZYrIqp0ERMgaziimGwViEFLc32J_RfPqwVFd07CJhOyZZ-6OzalbEFvCDfEExyakYMTe2HXYueKFOV',
+    img: assetPath('/images/service-carpentry.jpg'),
   },
 ]
 

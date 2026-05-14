@@ -1,3 +1,5 @@
+import { assetPath } from '../utils/assets'
+
 const contactDetails = [
   {
     icon: 'location_on',
@@ -49,7 +51,7 @@ export default function ContactUs() {
         <div className="absolute inset-0 z-0">
           <div className="absolute inset-0 bg-deep-charcoal/60 z-10" />
           <img
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAq8-Ebpsne4EWsnvF8PbCRq4WgGuIsvJpozTLZLzzfWFuqWX7h7piKCs4viO72jcRA8LPhC2EyKYS78CZo_7U9w2kip9QWsf4YpS2ZtWvlO3T-vi2j3qxS1NLR_Rj8ZMghVDPCO7x0mqXf1MfQd6W1V5HCxcMhlR5ZQVJErUfqcuG6Py5NBV2LEfb6VC2JuG70QCL7MEnSNCjpLPE-LwDXQj5zdZpqJUd-z7dCw1Zl1D0JLIkq-vY74p5fzuEuT8TPnvrHlMpOF_Wi"
+            src={assetPath('/images/hero-contact.jpg')}
             alt="Carpentry Workshop Background"
             className="w-full h-full object-cover"
           />
@@ -177,7 +179,7 @@ export default function ContactUs() {
       {/* Map section */}
       <section className="w-full h-[400px] bg-surface-container-high relative">
         <img
-          src="https://lh3.googleusercontent.com/aida-public/AB6AXuBg7hCHa68j6Sty1pLsUwXyBrLrHQAxc9UqaoS1jXu9z77N6MqYx1Uk38JbNUk5Du7BBsRs3WVk-jmkSg3YOOoieFP4qSWdEuD7FxQiNgLnvzmUZEKW38Xf8r2ezRSV_KBFfPMisYAxmpHtGUtAX52am9MarIwzTE8UrzP2uNwZn_wAN5l7AUIGOj7pySKaBFkltgYL8j953o9nbhEqX_8kBG9l7ycCFgYoEjqGLi28aVdjBkm0LXrb7uvIMp4his3BuzumeUmCOuof"
+          src={assetPath('/images/contact-map.jpg')}
           alt="Map of Sydney Office Location"
           className="w-full h-full object-cover opacity-60"
         />

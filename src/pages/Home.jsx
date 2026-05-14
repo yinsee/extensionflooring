@@ -1,5 +1,7 @@
 import { Link } from 'react-router-dom'
 
+import { assetPath } from '../utils/assets'
+
 export default function Home() {
   return (
     <>
@@ -8,7 +10,7 @@ export default function Home() {
         <div className="absolute inset-0 z-0">
           <div className="absolute inset-0 bg-deep-charcoal/60 z-10" />
           <img
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-dNIirP2_7SiJY4MG5UoP531VHR5fjgVv_H7PrrmoyO4qP6ZJGDBIyozlOHkADdkrWO61x4ws6kn7D_-8zNxDE3BwCa1SuNHUt77u75JV8qVx-_1E5C4utYFbiczlMZuBX-PWUWuyV3VsWxFbDHxEt6mvKZzBcs6vhD24CLjtuvVw3_vfC2qkAWURzvA2pcJXCJc_vj6YEcLgv3Tk56DmF6aD-J5CgPtSfy_sIBf4JB6DMe_QhRuzqnAHNO8pGgeqFy6yKpR4PUYG"
+            src={assetPath('/images/hero-craftsman.jpg')}
             alt="Premium hardwood flooring installation"
             className="w-full h-full object-cover"
           />
@@ -69,21 +71,21 @@ export default function Home() {
               tag: 'Premium',
               tagColor: 'bg-warm-oak',
               desc: 'European oak, walnut, and high-durability laminates installed with precision fitting and acoustic dampening.',
-              img: 'https://lh3.googleusercontent.com/aida-public/AB6AXuAV1bWoSjr0EDvagyylXEzgblWyeaxkRe5UI8b3tWGS6wiL9_n8bBsKb0UkiXLuY9md4EvigEXJklCJGsU4nE0TaEL6rRP4VNo_yQHs_FR6Eofc9PqARosHvJQZXsaNFLKUZgr2QdS7HF40xDmKIQkjPbTwQUFmGfyZtolbKO81gjib9ILA-2ZXzgZxxBi3SSjuptMyjyIxUxNSaFc-KHFacRwnrurawL4pEdVQp2PyrisKJ-WYiZpDViyWIEeQWbbKnP3CNQStAQfJ',
+              img: assetPath('/images/service-hardwood.jpg'),
             },
             {
               title: 'Premium Carpets',
               tag: null,
               tagColor: '',
               desc: 'Luxurious broadloom and carpet tiles for executive offices, luxury residences, and acoustic environments.',
-              img: 'https://lh3.googleusercontent.com/aida-public/AB6AXuAXQq0emsMbAX88P3Us6qnxRctdJDynU9ZMInUH8YCQSjWeVaZJYkIkhZaiSCeqnRIHAvhnENxwz9z-V35BWijyOnfYqxQXNR1SoGT6hurNwXyxZy_8EqJXqkCHP0TuAE9BdHmRZl60eHwD13RoyojjHtM41d9Kq1xLnOa4CnzwfIT7f9oyWNSKQ9_OuFdcz_wjuAZqG0aE8zb4ysagkNtGKa64jqH9AIikH-Dt0NyrhDAAdtN4mHAyBCa86KbAfP_L2PQWLgCWzWmy',
+              img: assetPath('/images/service-carpets.jpg'),
             },
             {
               title: 'Bespoke Carpentry',
               tag: 'Custom',
               tagColor: 'bg-deep-charcoal',
               desc: 'Custom skirting boards, architectural trim, staircase cladding, and structural sub-floor leveling.',
-              img: 'https://lh3.googleusercontent.com/aida-public/AB6AXuD65wcYsHXbgnbCtKafrMmrn2o1JYEEFxpvzkVQMIv1TH0uMKkp9zbEoeVnQXq1RUROecXcT0_tMqCg8E0ACav_SS4wtCDhtIsbR1uST-jhynG8lJVVEScQwOAu_JtwEnfWyEYE_oNLMuCzvIIFM8urbMOdGbG8Rx-HDVaXfNhHNIQoky0BOog9TJZ1A1jYprZYrIqp0ERMgaziimGwViEFLc32J_RfPqwVFd07CJhOyZZ-6OzalbEFvCDfEExyakYMTe2HXYueKFOV',
+              img: assetPath('/images/service-carpentry.jpg'),
             },
           ].map(({ title, tag, tagColor, desc, img }) => (
             <div key={title} className="bg-stucco-white border border-surface-variant rounded flex flex-col overflow-hidden group">
