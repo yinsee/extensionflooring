@@ -1,0 +1,70 @@
+import { Link } from 'react-router-dom'
+
+const serviceLinks = ['Hardwood', 'Vinyl', 'Carpets', 'Carpentry']
+const legalLinks = [
+  { label: 'Privacy Policy', to: '/privacy' },
+  { label: 'Terms', to: '/terms' },
+]
+
+export default function Footer() {
+  return (
+    <footer className="bg-deep-charcoal w-full py-16 px-margin-mobile md:px-margin-desktop mt-auto">
+      <div className="grid grid-cols-1 md:grid-cols-4 gap-gutter max-w-max-width mx-auto">
+
+        {/* Brand column */}
+        <div className="col-span-1 md:col-span-2 space-y-6">
+          <Link
+            to="/"
+            className="inline-block font-headline-md text-headline-md font-bold text-stucco-white uppercase tracking-widest focus:outline-none focus:ring-1 focus:ring-heritage-blue"
+          >
+            EXTENSION FLOORING
+          </Link>
+          <p className="font-body-md text-body-md text-outline-variant max-w-sm">
+            Premium carpentry and flooring specialists serving the Greater Sydney area with unparalleled craftsmanship and precision.
+          </p>
+        </div>
+
+        {/* Services column */}
+        <div className="col-span-1 space-y-4">
+          <h3 className="font-label-bold text-label-bold text-industrial-teal uppercase">Services</h3>
+          <ul className="space-y-3">
+            {serviceLinks.map((s) => (
+              <li key={s}>
+                <Link
+                  to="/services"
+                  className="font-body-md text-body-md text-outline-variant hover:text-warm-oak transition-colors duration-200 focus:outline-none focus:ring-1 focus:ring-heritage-blue block"
+                >
+                  {s}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        {/* Legal column */}
+        <div className="col-span-1 space-y-4">
+          <h3 className="font-label-bold text-label-bold text-industrial-teal uppercase">Legal</h3>
+          <ul className="space-y-3">
+            {legalLinks.map(({ label, to }) => (
+              <li key={label}>
+                <Link
+                  to={to}
+                  className="font-body-md text-body-md text-outline-variant hover:text-warm-oak transition-colors duration-200 focus:outline-none focus:ring-1 focus:ring-heritage-blue block"
+                >
+                  {label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+
+      {/* Copyright bar */}
+      <div className="max-w-max-width mx-auto mt-16 pt-8 border-t border-outline-variant/20">
+        <p className="font-label-sm text-label-sm text-outline-variant uppercase tracking-widest">
+          © 2024 EXTENSION FLOORING. LICENSED CARPENTRY &amp; FLOORING SPECIALISTS.
+        </p>
+      </div>
+    </footer>
+  )
+}
