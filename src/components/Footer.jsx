@@ -23,12 +23,12 @@ export default function Footer() {
         <div className="col-span-1 md:col-span-2 space-y-6">
           <Link
             to="/"
-            className="inline-block bg-white px-4 py-2.5 rounded-lg shadow-md hover:bg-white/95 transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-heritage-blue"
+            className="inline-block focus:outline-none focus:ring-1 focus:ring-heritage-blue"
           >
             <img
-              src={assetPath('/images/logo.webp')}
+              src={assetPath('/images/logo-white.webp')}
               alt="Extension Flooring Logo"
-              className="h-8 md:h-10 w-auto object-contain"
+              className="h-10 md:h-12 w-auto object-contain"
             />
           </Link>
           <p className="font-body-md text-body-md text-outline-variant max-w-sm leading-relaxed">
