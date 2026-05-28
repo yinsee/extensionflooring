@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { assetPath } from '../utils/assets'
 
 const serviceLinks = [
   'Structural Flooring Systems',
@@ -22,9 +23,13 @@ export default function Footer() {
         <div className="col-span-1 md:col-span-2 space-y-6">
           <Link
             to="/"
-            className="inline-block font-headline-md text-headline-md font-bold text-stucco-white uppercase tracking-widest focus:outline-none focus:ring-1 focus:ring-heritage-blue"
+            className="inline-block bg-white px-4 py-2.5 rounded-lg shadow-md hover:bg-white/95 transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-heritage-blue"
           >
-            EXTENSION FLOORING
+            <img
+              src={assetPath('/images/logo.webp')}
+              alt="Extension Flooring Logo"
+              className="h-8 md:h-10 w-auto object-contain"
+            />
           </Link>
           <p className="font-body-md text-body-md text-outline-variant max-w-sm leading-relaxed">
             Qualified carpenters providing precision flooring, structural staircases, and high-end fixing carpentry solutions across Western Australia.

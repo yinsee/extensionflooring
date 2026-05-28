@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
+import { assetPath } from '../utils/assets'
 
 const navLinks = [
   { label: 'Home', to: '/' },
@@ -24,9 +25,13 @@ export default function TopNav() {
         {/* Logo */}
         <Link
           to="/"
-          className="font-headline-md text-headline-md font-bold text-deep-charcoal tracking-tighter uppercase focus:outline-none focus:ring-1 focus:ring-heritage-blue"
+          className="flex items-center focus:outline-none focus:ring-1 focus:ring-heritage-blue"
         >
-          EXTENSION FLOORING
+          <img
+            src={assetPath('/images/logo.webp')}
+            alt="Extension Flooring Logo"
+            className="h-10 md:h-12 w-auto object-contain"
+          />
         </Link>
 
         {/* Desktop nav links */}
