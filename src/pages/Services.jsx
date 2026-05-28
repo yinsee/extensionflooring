@@ -4,35 +4,50 @@ import { assetPath } from '../utils/assets'
 
 const services = [
   {
-    title: 'Hardwood & Laminate',
-    tag: 'Premium',
-    tagColor: 'bg-warm-oak',
-    desc: 'We source and install top-tier engineered hardwood and high-durability laminates. Our precision fitting ensures seamless transitions, acoustic dampening, and long-lasting structural integrity for both residential and commercial spaces.',
-    features: ['European Oak & Walnut finishes', 'Commercial-grade laminate options', 'Moisture barrier & underlayment expertise'],
-    img: assetPath('/images/service-hardwood.jpg'),
+    title: 'Structural Flooring Systems',
+    desc: 'We execute premium solid hardwood, engineered timber, and laminate installations. Our qualified carpenters handle the entire structural layout, ensuring precise timber framing, complete moisture barriers, and sub-floor preparation that guarantee long-lasting structural integrity.',
+    features: [
+      'Solid Hardwood & Engineered Timber',
+      'Structural Timber Framing & Sub-flooring'
+    ],
+    img: assetPath('/images/structural-flooring.webp'),
   },
   {
-    title: 'Premium Carpets',
-    tag: null,
-    tagColor: '',
-    desc: 'Experience ultimate comfort and acoustic control with our curated selection of broadloom and carpet tiles. Ideal for executive offices, luxury residences, and specialized acoustic environments.',
-    features: ['100% Wool & Nylon blends', 'Custom sizing & binding services', 'Heavy-traffic commercial solutions'],
-    img: assetPath('/images/service-carpets.jpg'),
+    title: 'Custom Timber Staircases',
+    desc: 'Specialised carpentry in the structural construction and architectural cladding of bespoke timber staircases. Our team expertly reads plans, calculates layout alignment, cuts complex wood joints, and installs structural treads, risers, balustrades, and handrails to ensure maximum safety and structural trueness.',
+    features: [
+      'Structural Staircase Design & Construction',
+      'Precise Layout Alignment & Wood Joints',
+      'Treads, Balustrades & Timber Handrails'
+    ],
+    img: assetPath('/images/custom-timber-staircases.webp'),
   },
   {
-    title: 'Bespoke Carpentry',
-    tag: 'Custom',
-    tagColor: 'bg-deep-charcoal',
-    desc: 'Beyond flooring, we offer tailored carpentry services. From custom skirting boards and architectural trim to structural sub-floor leveling and bespoke staircase cladding, our master carpenters deliver flawless integration.',
-    features: ['Architectural trim & molding', 'Staircase design & cladding', 'Structural sub-floor preparation'],
-    img: assetPath('/images/service-carpentry.jpg'),
+    title: 'Fixing & Finishing Carpentry',
+    desc: 'Beyond surface floor coverings, we deliver high-end architectural fixing carpentry. We specialize in the precision installation of custom skirting boards, architraves, door/window frame adjustments, wall linings, and precision structural sub-floor leveling.',
+    features: [
+      'Custom Skirting Boards & Architraves',
+      'Door & Window Frame Integration',
+      'Wall Linings & Precision Sub-floor Leveling'
+    ],
+    img: assetPath('/images/fixing-finishing-carpentry.webp'),
+  },
+  {
+    title: 'Premium Carpeting',
+    desc: 'High-performance acoustic carpet tiles and luxury broadloom installations. Our coverings are tailored for commercial environments, executive offices, and premium residential spaces requiring strict compliance with architectural and acoustic specifications.',
+    features: [
+      '100% Wool & High-Performance Nylon Blends',
+      'Custom Stitching & Architectural Binding',
+      'Heavy-Traffic Commercial Acoustic Solutions'
+    ],
+    img: assetPath('/images/premium-carpeting.webp'),
   },
 ]
 
 const processSteps = [
   { phase: '01', title: 'Consultation', desc: 'On-site assessment, material selection, and detailed moisture/level testing to inform our proposal.', done: true },
-  { phase: '02', title: 'Preparation', desc: 'Sub-floor leveling, acoustic underlayment installation, and rigorous site protection measures.', done: true },
-  { phase: '03', title: 'Installation', desc: 'Precision fitting by master tradesmen adhering to strict architectural tolerances and timelines.', done: false },
+  { phase: '02', title: 'Preparation', desc: 'Blueprints Review & Sub-floor Engineering: Reading architectural plans, calculating material layouts, executing precise sub-floor leveling, and installing acoustic underlayment.', done: true },
+  { phase: '03', title: 'Installation', desc: 'Structural Execution: Precision fitting and framing by qualified carpenters, cutting exact joints, and verifying the trueness and alignment of all timber structures.', done: false },
   { phase: '04', title: 'Handover', desc: 'Final inspection, site cleanup, and comprehensive care instruction delivery to the client.', done: false },
 ]
 
@@ -43,16 +58,16 @@ export default function Services() {
       <section className="w-full bg-surface-container-low py-20 px-margin-mobile md:px-margin-desktop">
         <div className="max-w-max-width mx-auto text-center">
           <h1 className="font-display-lg text-display-lg text-deep-charcoal mb-6">Our Services</h1>
-          <p className="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
-            Expert craftsmanship across hardwood, premium carpets, and bespoke carpentry. Delivering architectural precision and enduring quality to every project.
+          <p className="font-body-lg text-body-lg text-on-surface-variant max-w-3xl mx-auto">
+            Master carpentry and precision structural flooring solutions engineered to the highest Australian standards. Delivering architectural integrity across Western Australia.
           </p>
         </div>
       </section>
 
       {/* Services grid */}
       <section className="py-20 px-margin-mobile md:px-margin-desktop max-w-max-width mx-auto">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
-          {services.map(({ title, tag, tagColor, desc, features, img }) => (
+        <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-gutter">
+          {services.map(({ title, desc, features, img }) => (
             <div key={title} className="bg-stucco-white border border-surface-variant rounded flex flex-col overflow-hidden group">
               <div className="h-64 bg-surface-container w-full relative overflow-hidden">
                 <img
@@ -60,15 +75,10 @@ export default function Services() {
                   alt={title}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
-                {tag && (
-                  <div className={`absolute top-4 left-4 ${tagColor} text-stucco-white px-3 py-1 rounded font-label-sm text-label-sm uppercase tracking-wider`}>
-                    {tag}
-                  </div>
-                )}
               </div>
               <div className="p-6 flex-grow flex flex-col">
                 <h3 className="font-headline-md text-headline-md text-deep-charcoal mb-3">{title}</h3>
-                <p className="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">{desc}</p>
+                <p className="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow leading-relaxed">{desc}</p>
                 <ul className="space-y-2">
                   {features.map((f) => (
                     <li key={f} className="flex items-start text-on-surface font-body-md text-body-md">
@@ -88,8 +98,8 @@ export default function Services() {
         <div className="max-w-max-width mx-auto">
           <div className="text-center mb-16">
             <h2 className="font-headline-lg text-headline-lg text-deep-charcoal mb-4">The Extension Process</h2>
-            <p className="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
-              A systematic, transparent approach ensuring precision from the initial consultation to the final polish.
+            <p className="font-body-lg text-body-lg text-on-surface-variant max-w-3xl mx-auto">
+              A systematic, transparent approach ensuring technical precision from the initial consultation to the final structural handover.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">

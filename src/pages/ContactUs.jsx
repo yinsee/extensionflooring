@@ -9,9 +9,8 @@ const contactDetails = [
     title: 'Office Address',
     content: (
       <>
-        Level 4, 120 Spencer Street<br />
-        Sydney NSW 2000<br />
-        Australia
+        5A Ionic Street, Rossmoyne, WA<br />
+        6148
       </>
     ),
   },
@@ -19,8 +18,8 @@ const contactDetails = [
     icon: 'call',
     title: 'Phone',
     content: (
-      <a href="tel:+61290000000" className="hover:text-heritage-blue transition-colors focus:outline-none focus:ring-1 focus:ring-heritage-blue">
-        +61 2 9000 0000
+      <a href="tel:0400000000" className="hover:text-heritage-blue transition-colors focus:outline-none focus:ring-1 focus:ring-heritage-blue">
+        04xx xxx xxx
       </a>
     ),
   },
@@ -28,8 +27,8 @@ const contactDetails = [
     icon: 'mail',
     title: 'Email',
     content: (
-      <a href="mailto:info@extensionflooring.com.au" className="hover:text-heritage-blue transition-colors focus:outline-none focus:ring-1 focus:ring-heritage-blue">
-        info@extensionflooring.com.au
+      <a href="mailto:projects@extensionflooring.com.au" className="hover:text-heritage-blue transition-colors focus:outline-none focus:ring-1 focus:ring-heritage-blue">
+        projects@extensionflooring.com.au
       </a>
     ),
   },
@@ -38,9 +37,8 @@ const contactDetails = [
     title: 'Business Hours',
     content: (
       <>
-        Monday – Friday: 7:00 AM – 5:00 PM<br />
-        Saturday: 8:00 AM – 1:00 PM<br />
-        Sunday: Closed
+        Monday – Friday: 9:00 AM – 5:00 PM<br />
+        Saturday & Sunday: Closed
       </>
     ),
   },
@@ -86,7 +84,7 @@ export default function ContactUs() {
         <div className="absolute inset-0 z-0">
           <div className="absolute inset-0 bg-deep-charcoal/60 z-10" />
           <img
-            src={assetPath('/images/hero-contact.jpg')}
+            src={assetPath('/images/hero-contact.webp')}
             alt="Carpentry Workshop Background"
             className="w-full h-full object-cover"
           />
@@ -94,7 +92,7 @@ export default function ContactUs() {
         <div className="relative z-20 text-center px-margin-mobile md:px-margin-desktop max-w-max-width mx-auto w-full">
           <h1 className="font-display-lg text-display-lg text-stucco-white mb-4 uppercase">Contact Us</h1>
           <p className="font-body-lg text-body-lg text-surface-container-low max-w-2xl mx-auto">
-            Get in touch with our team of specialists for your next premium flooring or carpentry project in Sydney.
+            Get in touch with our team of qualified specialists for your next premium flooring or carpentry project in Western Australia.
           </p>
         </div>
       </section>
@@ -178,10 +176,10 @@ export default function ContactUs() {
                     <label className="block font-label-bold text-label-bold text-deep-charcoal uppercase" htmlFor="service-type">Service Required</label>
                     <select id="service-type" name="service_type" className={inputClass}>
                       <option value="" disabled defaultValue="">Select a service...</option>
-                      <option value="hardwood">Hardwood Flooring</option>
-                      <option value="vinyl">Vinyl Flooring</option>
-                      <option value="carpets">Carpets</option>
-                      <option value="carpentry">General Carpentry</option>
+                      <option value="hardwood">Structural Flooring Systems</option>
+                      <option value="staircases">Custom Timber Staircases</option>
+                      <option value="carpentry">Fixing & Finishing Carpentry</option>
+                      <option value="carpets">Premium Carpeting</option>
                       <option value="other">Other Inquiry</option>
                     </select>
                   </div>
@@ -231,19 +229,36 @@ export default function ContactUs() {
       </section>
 
       {/* Map section */}
-      <section className="w-full h-[400px] bg-surface-container-high relative">
-        <img
-          src={assetPath('/images/contact-map.jpg')}
-          alt="Map of Sydney Office Location"
-          className="w-full h-full object-cover opacity-60"
+      <section className="w-full h-[400px] relative bg-surface-container-high overflow-hidden">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3382.4920677595304!2d115.8667165766299!3d-32.035582073977536!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2a32bcd8d7c38631%3A0xc12ecc43b6ce915a!2s5A%20Ionic%20St%2C%20Rossmoyne%20WA%206148%2C%20Australia!5e0!3m2!1sen!2sau!4v1716900000000!5m2!1sen!2sau"
+          width="100%"
+          height="520"
+          style={{ border: 0, marginTop: '-120px' }}
+          allowFullScreen=""
+          loading="lazy"
+          referrerPolicy="no-referrer-when-downgrade"
+          title="Google Map of 5A Ionic St, Rossmoyne WA 6148, Australia"
+          className="absolute top-0 left-0 w-full opacity-80"
         />
-        <div className="absolute inset-0 flex items-center justify-center md:justify-start md:px-margin-desktop pointer-events-none">
-          <div className="bg-stucco-white p-6 border border-surface-container-highest shadow-2xl rounded-lg max-w-sm pointer-events-auto">
-            <div className="flex items-center gap-3 mb-2">
-              <span className="inline-block w-2 h-2 bg-heritage-blue rounded-full" />
-              <h4 className="font-label-bold text-label-bold text-deep-charcoal uppercase">Headquarters</h4>
+        <div className="absolute inset-0 flex items-center justify-center md:justify-start md:px-margin-desktop pointer-events-none z-10">
+          <div className="bg-stucco-white p-6 border border-surface-container-highest shadow-2xl rounded-lg max-w-sm pointer-events-auto flex items-start gap-4">
+            <div className="flex-grow">
+              <div className="flex items-center gap-3 mb-2">
+                <span className="inline-block w-2 h-2 bg-heritage-blue rounded-full" />
+                <h4 className="font-label-bold text-label-bold text-deep-charcoal uppercase">Headquarters</h4>
+              </div>
+              <p className="font-body-md text-body-md text-on-surface-variant">5A Ionic Street, Rossmoyne, WA 6148</p>
             </div>
-            <p className="font-body-md text-body-md text-on-surface-variant">Sydney Central Business District</p>
+            <a
+              href="https://www.google.com/maps/place/5A+Ionic+St,+Rossmoyne+WA+6148,+Australia/@-32.0325606,115.8507391,14.02z/data=!4m6!3m5!1s0x2a32bcd8d7c38631:0xc12ecc43b6ce915a!8m2!3d-32.0355821!4d115.8692915!16s%2Fg%2F11c4d04qv4"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-deep-charcoal hover:text-heritage-blue transition-colors self-center p-2 rounded hover:bg-surface-container-high flex items-center justify-center focus:outline-none focus:ring-1 focus:ring-heritage-blue"
+              title="Open in Google Maps"
+            >
+              <span className="material-symbols-outlined text-[24px]">open_in_new</span>
+            </a>
           </div>
         </div>
       </section>

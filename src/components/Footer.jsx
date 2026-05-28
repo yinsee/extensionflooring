@@ -1,12 +1,19 @@
 import { Link } from 'react-router-dom'
 
-const serviceLinks = ['Hardwood', 'Vinyl', 'Carpets', 'Carpentry']
+const serviceLinks = [
+  'Structural Flooring Systems',
+  'Custom Timber Staircases',
+  'Fixing & Finishing Carpentry',
+  'Premium Carpeting'
+]
 const legalLinks = [
   { label: 'Privacy Policy', to: '/privacy' },
   { label: 'Terms', to: '/terms' },
 ]
 
 export default function Footer() {
+  const currentYear = new Date().getFullYear()
+
   return (
     <footer className="bg-deep-charcoal w-full py-16 px-margin-mobile md:px-margin-desktop mt-auto">
       <div className="grid grid-cols-1 md:grid-cols-4 gap-gutter max-w-max-width mx-auto">
@@ -19,8 +26,8 @@ export default function Footer() {
           >
             EXTENSION FLOORING
           </Link>
-          <p className="font-body-md text-body-md text-outline-variant max-w-sm">
-            Premium carpentry and flooring specialists serving the Greater Sydney area with unparalleled craftsmanship and precision.
+          <p className="font-body-md text-body-md text-outline-variant max-w-sm leading-relaxed">
+            Qualified carpenters providing precision flooring, structural staircases, and high-end fixing carpentry solutions across Western Australia.
           </p>
         </div>
 
@@ -60,9 +67,12 @@ export default function Footer() {
       </div>
 
       {/* Copyright bar */}
-      <div className="max-w-max-width mx-auto mt-16 pt-8 border-t border-outline-variant/20">
+      <div className="max-w-max-width mx-auto mt-16 pt-8 border-t border-outline-variant/20 flex flex-col md:flex-row justify-between gap-4">
         <p className="font-label-sm text-label-sm text-outline-variant uppercase tracking-widest">
-          © 2024 EXTENSION FLOORING. LICENSED CARPENTRY &amp; FLOORING SPECIALISTS.
+          © {currentYear} EXTENSION FLOORING.
+        </p>
+        <p className="font-label-sm text-label-sm text-outline-variant uppercase tracking-widest">
+          LICENSED CARPENTRY &amp; STRUCTURAL FLOORING SOLUTIONS.
         </p>
       </div>
     </footer>
