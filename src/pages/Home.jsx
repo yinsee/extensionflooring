@@ -20,7 +20,7 @@ export default function Home() {
             MASTER CARPENTRY, STRUCTURAL<br className="hidden md:inline" /> FLOORING & CUSTOM STAIRS
           </h1>
           <p className="font-body-lg text-body-lg text-surface-container-low max-w-3xl mx-auto mb-10 leading-relaxed">
-            Qualified Carpenters delivering precise flooring, complex timber staircase construction, and high-end fixing carpentry across Western Australia.
+            Qualified carpenters delivering precise flooring, complex timber staircase construction, and high-end fixing carpentry across Western Australia.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
@@ -55,12 +55,12 @@ export default function Home() {
             {
               title: 'Workplace Safety First',
               icon: 'health_and_safety',
-              desc: 'Committed to the highest OHS standards. Our carpenters maintain Work Safely at Heights and other trade safety qualifications.',
+              desc: 'Committed to the highest OHS standards. Our team maintains Working at Heights certification and adheres to all rigorous trade safety protocols.',
             },
             {
               title: 'Enduring Timber Quality',
               icon: 'workspace_premium',
-              desc: 'Reliable, guaranteed workmanship from qualified carpenters. We read and interpret architectural plans accurately.',
+              desc: 'We provide expert, guaranteed workmanship. Our professionals excel at reading and interpreting complex architectural plans with absolute accuracy.',
             },
           ].map(({ title, icon, desc }, index) => {
             let borderClasses = '';
@@ -123,7 +123,7 @@ export default function Home() {
             },
             {
               title: 'Premium Carpeting',
-              desc: 'High-performance acoustic tiles and luxury broadloom carpeting. Expertly tailored for executive commercial spaces and premium residential interiors.',
+              desc: 'High-performance acoustic tiles and luxury broadloom carpeting. Expertly tailored for executive commercial spaces and premium residential interiors, complementing our precise sub-floor preparation.',
               img: assetPath('/images/premium-carpeting.webp'),
             },
           ].map(({ title, desc, img }) => (

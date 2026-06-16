@@ -24,7 +24,7 @@ const services = [
   },
   {
     title: 'Fixing & Finishing Carpentry',
-    desc: 'Beyond surface floor coverings, we deliver high-end architectural fixing carpentry. We specialize in the precision installation of custom skirting boards, architraves, door/window frame adjustments, wall linings, and precision structural sub-floor leveling.',
+    desc: 'Beyond surface floor coverings, we deliver high-end architectural fixing carpentry. We specialise in the precision installation of custom skirting boards, architraves, door/window frame adjustments, wall linings, and precision structural sub-floor leveling.',
     features: [
       'Custom Skirting Boards & Architraves',
       'Door & Window Frame Integration',

@@ -126,7 +126,7 @@ export default function AboutUs() {
               Ready to Elevate Your Space?
             </h2>
             <p className="font-body-lg text-body-lg text-surface-variant mb-10 max-w-3xl mx-auto">
-              Contact us today to discuss your project requirements. Our specialized team is ready to provide comprehensive technical consultations and tailored solutions for premier residential and commercial builds across Western Australia.
+              Contact us today to discuss your project requirements. Our specialised team is ready to provide comprehensive technical consultations and tailored solutions for premier residential and commercial builds across Western Australia.
             </p>
             <Link
               to="/contact"
